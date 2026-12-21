@@ -1,5 +1,5 @@
 import Toast from '@vant/weapp/toast/toast'
-const KEY = 'WEATHER_API_KEY_REMOVED'
+import { WEATHER_API_KEY } from '../../config'
 Page({
   // 高得API的KEY
   /**
@@ -234,7 +234,7 @@ Page({
           wx.request({
             url: "https://restapi.amap.com/v3/geocode/regeo?parameters",
             data: {
-              key: KEY, //填入自己申请到的Key
+              key: WEATHER_API_KEY,
               location: res.longitude + "," + res.latitude, //传入经纬度
             },
             header: {
@@ -256,7 +256,7 @@ Page({
               wx.request({
                 url: "https://restapi.amap.com/v3/weather/weatherInfo",
                 data: {
-                  key: KEY, //填入自己申请到的Key
+                  key: WEATHER_API_KEY,
                   city: res.data.regeocode.addressComponent.adcode, //传入地区编码
                 },
                 header: {

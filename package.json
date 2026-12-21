@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "config": "node scripts/generate-config.js"
+  },
   "dependencies": {
     "@vant/weapp": "^1.11.6",
     "mobx-miniprogram": "^6.12.3",

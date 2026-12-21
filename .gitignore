@@ -14,3 +14,9 @@ $RECYCLE.BIN/
 node_modules/
 
 miniprogram_npm/
+
+# Local environment and generated app config
+.env
+.env.*
+!.env.example
+config.js
